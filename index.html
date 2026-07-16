@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Recuperação de senha</title>
+</head>
+
+<body>
+
+<h2>Abrindo aplicativo Renova...</h2>
+
+<p>
+Se o aplicativo não abrir automaticamente,
+<a id="link">clique aqui</a>.
+</p>
+
+<script>
+    const params = window.location.search;
+
+    const appLink = "renova://reset-password" + params;
+
+    document.getElementById("link").href = appLink;
+
+    window.location.href = appLink;
+</script>
+
+</body>
+</html>
